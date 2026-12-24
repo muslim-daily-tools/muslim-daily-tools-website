@@ -123,9 +123,9 @@ function PedalPromptPrivacyPolicy() {
             Email:{' '}
             <a
               className="font-medium text-primary underline-offset-4 hover:underline"
-              href="mailto:the.quran.tab@gmail.com"
+              href="mailto:feedback@muslimdailytools.com"
             >
-              the.quran.tab@gmail.com
+              feedback@muslimdailytools.com
             </a>
           </p>
         </PolicySection>
