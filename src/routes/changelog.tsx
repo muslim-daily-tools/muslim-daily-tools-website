@@ -74,6 +74,45 @@ const changelogs: Array<ToolChangelog> = [
     logo: QuranTabLogo,
     versions: [
       {
+        version: '4.17.0',
+        date: '2026-12-31',
+        changes: [
+          {
+            category: 'new',
+            items: [
+              { description: 'changelog:quranTab.v4170.new1' },
+              { description: 'changelog:quranTab.v4170.new2' },
+              { description: 'changelog:quranTab.v4170.new3' },
+              { description: 'changelog:quranTab.v4170.new4' },
+              { description: 'changelog:quranTab.v4170.new5' },
+              { description: 'changelog:quranTab.v4170.new6' },
+              { description: 'changelog:quranTab.v4170.new7' },
+            ],
+          },
+          {
+            category: 'improved',
+            items: [
+              { description: 'changelog:quranTab.v4170.improved1' },
+              { description: 'changelog:quranTab.v4170.improved2' },
+              { description: 'changelog:quranTab.v4170.improved3' },
+              { description: 'changelog:quranTab.v4170.improved4' },
+              { description: 'changelog:quranTab.v4170.improved5' },
+              { description: 'changelog:quranTab.v4170.improved6' },
+            ],
+          },
+          {
+            category: 'fixed',
+            items: [
+              { description: 'changelog:quranTab.v4170.fixed1' },
+              { description: 'changelog:quranTab.v4170.fixed2' },
+              { description: 'changelog:quranTab.v4170.fixed3' },
+              { description: 'changelog:quranTab.v4170.fixed4' },
+              { description: 'changelog:quranTab.v4170.fixed5' },
+            ],
+          },
+        ],
+      },
+      {
         version: '4.16.0',
         date: '2026-11-10',
         changes: [
