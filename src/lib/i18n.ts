@@ -379,7 +379,7 @@ const resources = {
       },
       quranTab: {
         v4170: {
-          new1: 'The toolbar icon now counts down to the iqama in green after the adhan. It is set to 20 minutes, and you can change it for each prayer or turn it off in Settings > Prayer. On Fridays it goes straight to Asr after Jumuʿah time',
+          new1: 'After the adhan, the toolbar icon now shows the minutes passed in green until the iqama time. It is set to 20 minutes, and you can change it for each prayer or turn it off in Settings > Prayer. When it is off, and for Jumuʿah on Fridays, the icon goes from NOW to the countdown to the next prayer',
           new2: 'Get a reminder before the adhan or before the iqama, and choose a different adhan or reminder for each prayer',
           new3: 'See the days left until Ramadan beside the Hijri date and, during Ramadan, the suhoor and iftar times',
           new4: 'Switch the monthly prayer calendar to Hijri months, and jump to any month or year',
@@ -1088,7 +1088,7 @@ const resources = {
       },
       quranTab: {
         v4170: {
-          new1: 'تعرض أيقونة المتصفح الآن عدًّا تنازليًا أخضر حتى الإقامة بعد الأذان. المدة 20 دقيقة، ويمكنك تغييرها لكل صلاة أو إيقافها من الإعدادات > الصلاة. ويوم الجمعة تنتقل بعد وقت الجمعة إلى العصر مباشرة',
+          new1: 'بعد الأذان، تعرض أيقونة المتصفح الآن الدقائق التي مضت باللون الأخضر حتى وقت الإقامة. المدة 20 دقيقة، ويمكنك تغييرها لكل صلاة أو إيقافها من الإعدادات > الصلاة. وعند إيقافها، وفي صلاة الجمعة، تنتقل الأيقونة من «الآن» إلى العد التنازلي للصلاة التالية',
           new2: 'احصل على تذكير قبل الأذان أو قبل الإقامة، واختر لكل صلاة الأذان أو التذكير الذي يناسبك',
           new3: 'شاهد الأيام المتبقية على رمضان بجانب التاريخ الهجري، وفي رمضان أوقات السحور والإفطار',
           new4: 'اعرض تقويم الصلاة الشهري بالأشهر الهجرية، وانتقل إلى أي شهر أو سنة',
