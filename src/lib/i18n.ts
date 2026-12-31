@@ -378,6 +378,34 @@ const resources = {
         },
       },
       quranTab: {
+        v4170: {
+          new1: 'After the adhan, the toolbar icon now shows the minutes passed in green until the iqama time. It is set to 20 minutes, and you can change it for each prayer or turn it off in Settings > Prayer. When it is off, and for Jumuʿah on Fridays, the icon goes from NOW to the countdown to the next prayer',
+          new2: 'Get a reminder before the adhan or before the iqama, and choose a different adhan or reminder for each prayer',
+          new3: 'See the days left until Ramadan beside the Hijri date and, during Ramadan, the suhoor and iftar times',
+          new4: 'Switch the monthly prayer calendar to Hijri months, and jump to any month or year',
+          new5: 'Stop the adhan from the toolbar icon window, or from its notification in Chrome',
+          new6: 'Set up your city, adhan and backgrounds in four quick steps from Settings > Help and data > Quick setup',
+          new7: 'Read the short Al-Mukhtasar tafseer in English, and switch between English and Arabic tafseers in the tafseer window',
+          improved1: 'Find every setting in one window with tabs and search',
+          improved2:
+            'Hear clearer recitation from 14 reciters, including Al-Husary, Alafasy and Al-Sudais',
+          improved3: 'Filter reciters by style: Murattal, Mujawwad or Muallim',
+          improved4:
+            'The background photo is now softly blurred so text is easier to read. To see it sharp again, turn the blur off in Settings > Appearance',
+          improved5:
+            'Text is easier to read in light and dark mode, and the prayer card tells you when it is time to pray',
+          improved6:
+            'See the source and version of your translation from QuranEnc.com in Settings > Quran',
+          fixed1:
+            'Your settings and shortcuts are now kept if the computer shuts down suddenly',
+          fixed2:
+            'The daylight saving button that could make every prayer an hour late is gone. If you had it on, Quran Tab asks you which time is right',
+          fixed3:
+            'Isha in Ramadan is now 120 minutes after Maghrib with the Umm al-Qura method',
+          fixed4:
+            'Continuous recitation now goes on to the next surah when you start on a surah’s last verse',
+          fixed5: 'The most visited sites can now be turned on in Firefox',
+        },
         v4160: {
           new1: 'Copy a tafseer with one click from the tafseer window, together with its verse and source',
           new2: 'Reset all prayer time adjustments at once from the adjustments window',
@@ -1059,6 +1087,35 @@ const resources = {
         },
       },
       quranTab: {
+        v4170: {
+          new1: 'بعد الأذان، تعرض أيقونة المتصفح الآن الدقائق التي مضت باللون الأخضر حتى وقت الإقامة. المدة 20 دقيقة، ويمكنك تغييرها لكل صلاة أو إيقافها من الإعدادات > الصلاة. وعند إيقافها، وفي صلاة الجمعة، تنتقل الأيقونة من «الآن» إلى العد التنازلي للصلاة التالية',
+          new2: 'احصل على تذكير قبل الأذان أو قبل الإقامة، واختر لكل صلاة الأذان أو التذكير الذي يناسبك',
+          new3: 'شاهد الأيام المتبقية على رمضان بجانب التاريخ الهجري، وفي رمضان أوقات السحور والإفطار',
+          new4: 'اعرض تقويم الصلاة الشهري بالأشهر الهجرية، وانتقل إلى أي شهر أو سنة',
+          new5: 'أوقف الأذان من نافذة أيقونة المتصفح، أو من الإشعار نفسه في Chrome',
+          new6: 'اضبط مدينتك والأذان والخلفيات في أربع خطوات سريعة من الإعدادات > المساعدة والبيانات > الإعداد السريع',
+          new7: 'اقرأ «المختصر في التفسير» بالإنجليزية، وبدّل بين التفاسير الإنجليزية والعربية في نافذة التفسير',
+          improved1:
+            'تجد كل الإعدادات في نافذة واحدة مقسّمة إلى أقسام، مع إمكانية البحث فيها',
+          improved2:
+            'استمع إلى تلاوة أوضح من 14 قارئًا، منهم الحصري والعفاسي والسديس',
+          improved3: 'صفِّ القرّاء حسب أسلوب التلاوة: مرتل أو مجود أو معلم',
+          improved4:
+            'أصبحت صورة الخلفية ضبابية قليلًا لتسهل قراءة النص. لإظهارها واضحة كما كانت، أوقف التأثير الضبابي من الإعدادات > المظهر',
+          improved5:
+            'أصبحت قراءة النصوص أسهل في الوضعين الفاتح والداكن، وتخبرك بطاقة الصلاة عندما يحين وقتها',
+          improved6:
+            'اعرف مصدر الترجمة وإصدارها من QuranEnc.com في الإعدادات > القرآن',
+          fixed1:
+            'تبقى إعداداتك وروابطك السريعة محفوظة حتى لو انطفأ الجهاز فجأة',
+          fixed2:
+            'أزلنا زر التوقيت الصيفي الذي كان قد يؤخر كل الصلوات ساعة. وإن كان مفعّلًا لديك، فسيسألك Quran Tab عن الوقت الصحيح',
+          fixed3:
+            'أصبح العشاء في رمضان بعد المغرب بـ 120 دقيقة حسب تقويم أم القرى',
+          fixed4:
+            'تنتقل التلاوة المستمرة الآن إلى السورة التالية عندما تبدأ من آخر آية في السورة',
+          fixed5: 'أصبح بالإمكان تشغيل المواقع الأكثر زيارة في Firefox',
+        },
         v4160: {
           new1: 'انسخ التفسير بنقرة واحدة من نافذة التفسير، مع الآية واسم المصدر',
           new2: 'أعد ضبط كل تعديلات مواقيت الصلاة دفعة واحدة من نافذة التعديلات',
